@@ -1,0 +1,91 @@
+{
+  "auditDate": "2026-07-23",
+  "baseUrl": "http://127.0.0.1:4174",
+  "configuration": "Sem VITE_CONTACT_ENDPOINT",
+  "results": [
+    {
+      "viewport": {
+        "name": "mobile-360",
+        "width": 360,
+        "height": 800
+      },
+      "state": {
+        "formCount": 0,
+        "statusCount": 1,
+        "statusText": "Envio indisponível no momentoEsta página será atualizada quando a DevClub fornecer um e-mail, telefone, mensageria ou endpoint oficial para o recebimento seguro de mensagens.",
+        "contactLinks": []
+      },
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 2
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "name": "desktop-1440",
+        "width": 1440,
+        "height": 1000
+      },
+      "state": {
+        "formCount": 0,
+        "statusCount": 1,
+        "statusText": "Envio indisponível no momentoEsta página será atualizada quando a DevClub fornecer um e-mail, telefone, mensageria ou endpoint oficial para o recebimento seguro de mensagens.",
+        "contactLinks": []
+      },
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 2
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 1
+        }
+      ]
+    }
+  ],
+  "fallbackActions": [
+    {
+      "text": "Ver soluções",
+      "href": "/solucoes"
+    },
+    {
+      "text": "Ver soluções",
+      "href": "/solucoes"
+    },
+    {
+      "text": "Explorar soluções",
+      "href": "/solucoes"
+    },
+    {
+      "text": "Sobre a DevClub",
+      "href": "/sobre"
+    },
+    {
+      "text": "Ver soluções",
+      "href": "/solucoes"
+    },
+    {
+      "text": "Conhecer soluções",
+      "href": "/solucoes"
+    },
+    {
+      "text": "Ver soluções",
+      "href": "/solucoes"
+    }
+  ]
+}

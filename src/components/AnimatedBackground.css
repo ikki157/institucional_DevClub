@@ -1,0 +1,471 @@
+:root {
+  --motion-bg-base: #f4f5ee;
+  --motion-primary: 73 76 60;
+  --motion-secondary: 181 217 0;
+  --motion-line: 73 76 60;
+  --motion-glow: 181 217 0;
+  --motion-particle: 73 76 60;
+  --motion-layer-opacity: .44;
+  --motion-blur: 28px;
+  --motion-surface-muted: rgba(233, 235, 224, .9);
+}
+
+:root[data-theme="dark"] {
+  --motion-bg-base: #161a12;
+  --motion-primary: 181 196 156;
+  --motion-secondary: 181 217 0;
+  --motion-line: 220 228 204;
+  --motion-glow: 181 217 0;
+  --motion-particle: 214 237 103;
+  --motion-layer-opacity: .32;
+  --motion-blur: 32px;
+  --motion-surface-muted: rgba(30, 36, 25, .92);
+}
+
+#root {
+  position: relative;
+  min-height: 100vh;
+  isolation: isolate;
+}
+
+.animated-background {
+  --motion-mesh-duration: 26s;
+  --motion-particle-duration: 22s;
+  --motion-mesh-x: 38px;
+  --motion-mesh-y: 22px;
+  --motion-particle-x: 96px;
+  --motion-particle-y: 52px;
+  --motion-pattern-opacity: .18;
+  --motion-orbit-opacity: .34;
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  overflow: clip;
+  contain: strict;
+  pointer-events: none;
+  background: var(--motion-bg-base);
+}
+
+.animated-background__layer {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+.orbital-art,
+.hero__art {
+  pointer-events: none;
+}
+
+.animated-background__mesh {
+  top: -9vmax;
+  left: -7vmax;
+  width: min(42vmax, 440px);
+  aspect-ratio: 1;
+  border-radius: 46% 54% 58% 42%;
+  opacity: var(--motion-layer-opacity);
+  background:
+    radial-gradient(circle at 18% 22%, rgb(var(--motion-secondary) / .2), transparent 27%),
+    radial-gradient(circle at 82% 17%, rgb(var(--motion-primary) / .2), transparent 31%),
+    radial-gradient(circle at 68% 82%, rgb(var(--motion-glow) / .12), transparent 25%),
+    radial-gradient(circle at 28% 76%, rgb(var(--motion-primary) / .12), transparent 30%);
+  box-shadow: 0 0 var(--motion-blur) rgb(var(--motion-glow) / .06);
+  animation: motion-mesh var(--motion-mesh-duration) cubic-bezier(.45, .05, .25, 1) infinite alternate;
+  will-change: transform, opacity;
+}
+
+.animated-background__pattern {
+  inset: -10%;
+  opacity: var(--motion-pattern-opacity);
+  background-image:
+    linear-gradient(rgb(var(--motion-line) / .23) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--motion-line) / .23) 1px, transparent 1px),
+    radial-gradient(circle, rgb(var(--motion-particle) / .64) 0 1.5px, transparent 2px);
+  background-position: center;
+  background-size: 72px 72px, 72px 72px, 144px 144px;
+  mask-image: radial-gradient(ellipse at 50% 48%, #000 0 28%, transparent 75%);
+}
+
+.animated-background__orbit {
+  top: 9%;
+  right: -8vmax;
+  width: min(58vmax, 840px);
+  aspect-ratio: 1.45;
+  border: 1px solid rgb(var(--motion-line) / .34);
+  border-radius: 50%;
+  opacity: var(--motion-orbit-opacity);
+  box-shadow:
+    0 0 0 52px rgb(var(--motion-line) / .035),
+    0 0 80px rgb(var(--motion-glow) / .08);
+}
+
+.animated-background__orbit::before,
+.animated-background__orbit::after {
+  content: "";
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+}
+
+.animated-background__orbit::before {
+  top: 13%;
+  left: 18%;
+  width: 9px;
+  aspect-ratio: 1;
+  background: rgb(var(--motion-particle) / .78);
+  box-shadow: 0 0 0 10px rgb(var(--motion-glow) / .08);
+  animation: motion-particle var(--motion-particle-duration) cubic-bezier(.42, 0, .29, 1) infinite alternate;
+  will-change: transform, opacity;
+}
+
+.animated-background__orbit::after {
+  right: 21%;
+  bottom: 10%;
+  width: 4px;
+  aspect-ratio: 1;
+  background: rgb(var(--motion-secondary) / .72);
+}
+
+.animated-background--home {
+  --motion-layer-opacity: .5;
+  --motion-pattern-opacity: .2;
+  --motion-orbit-opacity: .42;
+  --motion-mesh-x: 42px;
+  --motion-mesh-y: 24px;
+}
+
+.animated-background--home .animated-background__mesh {
+  top: 7%;
+  left: 8%;
+  transform-origin: 66% 38%;
+}
+
+.animated-background--about {
+  --motion-mesh-duration: 32s;
+  --motion-mesh-x: 8px;
+  --motion-mesh-y: 52px;
+  --motion-particle-x: 22px;
+  --motion-particle-y: 86px;
+  --motion-pattern-opacity: .16;
+}
+
+.animated-background--about .animated-background__mesh {
+  top: 23%;
+  left: 56%;
+}
+
+.animated-background--about .animated-background__pattern {
+  inset-inline: 6%;
+  background-image:
+    linear-gradient(90deg, rgb(var(--motion-line) / .3) 1px, transparent 1px),
+    radial-gradient(circle, rgb(var(--motion-particle) / .72) 0 2px, transparent 2.5px);
+  background-position: 14% 0, calc(14% - 1px) 20px;
+  background-size: 18% 100%, 18% 168px;
+  mask-image: linear-gradient(to bottom, transparent, #000 18%, #000 82%, transparent);
+}
+
+.animated-background--about .animated-background__orbit {
+  top: 21%;
+  right: 7%;
+  width: min(34vmax, 520px);
+  aspect-ratio: .7;
+  rotate: 12deg;
+}
+
+.animated-background--solutions {
+  --motion-pattern-opacity: .24;
+  --motion-orbit-opacity: .27;
+  --motion-mesh-x: 28px;
+  --motion-mesh-y: 18px;
+  --motion-particle-x: 64px;
+  --motion-particle-y: 64px;
+}
+
+.animated-background--solutions .animated-background__mesh {
+  top: 51%;
+  left: 2%;
+}
+
+.animated-background--solutions .animated-background__pattern {
+  background-image:
+    linear-gradient(rgb(var(--motion-line) / .27) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--motion-line) / .27) 1px, transparent 1px),
+    radial-gradient(circle, rgb(var(--motion-secondary) / .78) 0 2px, transparent 2.5px);
+  background-size: 56px 56px, 56px 56px, 112px 112px;
+  mask-image: linear-gradient(115deg, transparent 5%, #000 32%, #000 69%, transparent 96%);
+}
+
+.animated-background--solutions .animated-background__orbit {
+  top: 57%;
+  right: -4%;
+  width: min(38vmax, 580px);
+  aspect-ratio: 1;
+  border-radius: 26%;
+  rotate: 32deg;
+}
+
+.animated-background--team {
+  --motion-layer-opacity: .53;
+  --motion-pattern-opacity: .17;
+  --motion-orbit-opacity: .3;
+  --motion-mesh-x: 26px;
+  --motion-mesh-y: 34px;
+  --motion-particle-x: 72px;
+  --motion-particle-y: 48px;
+}
+
+.animated-background--team .animated-background__mesh {
+  top: 12%;
+  left: 42%;
+  background:
+    radial-gradient(circle at 23% 30%, rgb(var(--motion-secondary) / .17), transparent 24%),
+    radial-gradient(circle at 48% 52%, rgb(var(--motion-primary) / .2), transparent 29%),
+    radial-gradient(circle at 78% 33%, rgb(var(--motion-glow) / .13), transparent 23%),
+    radial-gradient(circle at 68% 78%, rgb(var(--motion-primary) / .17), transparent 28%);
+}
+
+.animated-background--team .animated-background__pattern {
+  background-image:
+    radial-gradient(circle, rgb(var(--motion-particle) / .68) 0 2px, transparent 2.5px),
+    linear-gradient(35deg, transparent 49.7%, rgb(var(--motion-line) / .22) 50%, transparent 50.3%);
+  background-size: 132px 132px, 264px 264px;
+  mask-image: radial-gradient(circle at 54% 48%, #000 10%, transparent 70%);
+}
+
+.animated-background--team .animated-background__orbit {
+  top: 36%;
+  right: 13%;
+  width: min(40vmax, 620px);
+  aspect-ratio: 1;
+  border-radius: 43% 57% 56% 44%;
+}
+
+.animated-background--projects {
+  --motion-pattern-opacity: .2;
+  --motion-orbit-opacity: .3;
+  --motion-mesh-x: 58px;
+  --motion-mesh-y: 8px;
+  --motion-particle-x: 110px;
+  --motion-particle-y: 16px;
+}
+
+.animated-background--projects .animated-background__mesh {
+  top: 48%;
+  left: -5%;
+}
+
+.animated-background--projects .animated-background__pattern {
+  inset: 4% -12%;
+  background-image:
+    repeating-linear-gradient(0deg, transparent 0 84px, rgb(var(--motion-line) / .25) 85px 86px),
+    repeating-linear-gradient(90deg, transparent 0 210px, rgb(var(--motion-line) / .2) 211px 212px);
+  background-size: auto;
+  mask-image: linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent);
+}
+
+.animated-background--projects .animated-background__orbit {
+  top: 12%;
+  right: 8%;
+  width: min(42vmax, 640px);
+  aspect-ratio: 1.55;
+  border-radius: 3%;
+  rotate: -8deg;
+  box-shadow:
+    36px 32px 0 -35px rgb(var(--motion-line) / .28),
+    72px 64px 0 -70px rgb(var(--motion-line) / .18);
+}
+
+.animated-background--contact {
+  --motion-layer-opacity: .35;
+  --motion-pattern-opacity: .1;
+  --motion-orbit-opacity: .2;
+  --motion-mesh-duration: 38s;
+  --motion-particle-duration: 36s;
+  --motion-mesh-x: 12px;
+  --motion-mesh-y: 12px;
+  --motion-particle-x: 24px;
+  --motion-particle-y: 18px;
+}
+
+.animated-background--contact .animated-background__mesh {
+  top: 36%;
+  left: 56%;
+  background:
+    radial-gradient(circle at 82% 25%, rgb(var(--motion-secondary) / .13), transparent 24%),
+    radial-gradient(circle at 16% 72%, rgb(var(--motion-primary) / .16), transparent 28%);
+}
+
+.animated-background--contact .animated-background__pattern {
+  background-image:
+    radial-gradient(circle, rgb(var(--motion-particle) / .55) 0 1.25px, transparent 1.75px);
+  background-size: 148px 148px;
+  mask-image: radial-gradient(circle at 72% 52%, #000, transparent 66%);
+}
+
+.animated-background--contact .animated-background__orbit {
+  top: 45%;
+  right: 8%;
+  width: min(30vmax, 440px);
+  aspect-ratio: 1;
+}
+
+.animated-background--not-found {
+  --motion-layer-opacity: .28;
+  --motion-pattern-opacity: 0;
+  --motion-orbit-opacity: .28;
+  --motion-mesh-duration: 42s;
+  --motion-particle-duration: 38s;
+  --motion-mesh-x: 10px;
+  --motion-mesh-y: 14px;
+  --motion-particle-x: 38px;
+  --motion-particle-y: 24px;
+}
+
+.animated-background--not-found .animated-background__mesh {
+  top: 36%;
+  left: 4%;
+  background:
+    radial-gradient(circle at 52% 42%, rgb(var(--motion-secondary) / .13), transparent 23%),
+    radial-gradient(circle at 50% 50%, rgb(var(--motion-primary) / .14), transparent 36%);
+}
+
+.animated-background--not-found .animated-background__pattern {
+  display: none;
+}
+
+.animated-background--not-found .animated-background__orbit {
+  top: 20%;
+  right: 13%;
+  width: min(32vmax, 460px);
+  aspect-ratio: 1;
+}
+
+.page-transition,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+.section--muted {
+  background: var(--motion-surface-muted);
+}
+
+.site-footer {
+  isolation: isolate;
+}
+
+.site-footer::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 82% 15%, rgb(var(--motion-secondary) / .045), transparent 24%),
+    linear-gradient(115deg, transparent 42%, rgb(var(--motion-line) / .025) 42.2%, transparent 42.5%);
+  background-size: auto, 96px 96px;
+}
+
+@keyframes motion-mesh {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: calc(var(--motion-layer-opacity) - .04);
+  }
+  48% {
+    transform: translate3d(var(--motion-mesh-x), var(--motion-mesh-y), 0) scale(1.025);
+  }
+  100% {
+    transform: translate3d(var(--motion-mesh-x), 0, 0) scale(1.012);
+    opacity: var(--motion-layer-opacity);
+  }
+}
+
+@keyframes motion-particle {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: .54;
+  }
+  100% {
+    transform: translate3d(var(--motion-particle-x), var(--motion-particle-y), 0);
+    opacity: .92;
+  }
+}
+
+@media (max-width: 900px) {
+  .animated-background {
+    --motion-layer-opacity: .34;
+    --motion-pattern-opacity: .12;
+    --motion-orbit-opacity: .2;
+  }
+
+  .animated-background__mesh {
+    width: min(50vmax, 380px);
+  }
+
+  .animated-background__orbit {
+    right: -24vmax;
+    width: min(68vmax, 560px);
+  }
+}
+
+@media (max-width: 600px), (hover: none) and (pointer: coarse) {
+  .animated-background {
+    --motion-layer-opacity: .28;
+    --motion-pattern-opacity: .1;
+    background: var(--motion-bg-base);
+  }
+
+  .animated-background__mesh {
+    width: min(66vmax, 280px);
+    box-shadow: none;
+    animation-duration: 34s;
+  }
+
+  .animated-background__pattern {
+    inset: -4%;
+  }
+
+  .animated-background__orbit {
+    display: none;
+  }
+}
+
+@media (max-height: 520px) and (orientation: landscape) {
+  .animated-background__orbit {
+    display: none;
+  }
+
+  .animated-background__mesh {
+    box-shadow: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated-background__layer {
+    animation: none !important;
+    transform: none !important;
+    will-change: auto;
+  }
+
+  .animated-background__orbit::before {
+    animation: none !important;
+    transform: none !important;
+    will-change: auto;
+  }
+
+  .animated-background__mesh {
+    opacity: calc(var(--motion-layer-opacity) - .04);
+  }
+
+  .animated-background__pattern {
+    opacity: calc(var(--motion-pattern-opacity) - .02);
+  }
+
+  .animated-background__orbit {
+    opacity: calc(var(--motion-orbit-opacity) - .04);
+  }
+}

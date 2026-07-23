@@ -1,0 +1,4 @@
+interface:
+  display_name: "Criar Site Institucional"
+  short_description: "Crie sites institucionais profissionais"
+  default_prompt: "Use $criar-site-institucional para criar ou aprimorar este site institucional com qualidade de produção."

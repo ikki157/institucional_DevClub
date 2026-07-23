@@ -1,0 +1,4596 @@
+{
+  "auditDate": "2026-07-23",
+  "baseUrl": "http://127.0.0.1:4174",
+  "configuration": "Sem VITE_CONTACT_ENDPOINT",
+  "results": [
+    {
+      "route": "/contato",
+      "viewport": "mobile-360",
+      "state": "publico-sem-endpoint",
+      "theme": "light",
+      "testEngine": {
+        "name": "axe-core",
+        "version": "4.12.1"
+      },
+      "testEnvironment": {
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "windowWidth": 360,
+        "windowHeight": 800,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "RGAA-3.2.1",
+            "RGAAv4",
+            "TT13.c",
+            "TTv5",
+            "cat.color",
+            "wcag143",
+            "wcag2aa"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "impact": "serious",
+              "target": [
+                "h1"
+              ],
+              "html": "<h1>Vamos dar contexto ao que vem depois.</h1>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure an element's role supports its ARIA attributes",
+          "help": "Elements must only use supported ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-allowed-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-conditional-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure ARIA attributes are used as described in the specification of the element's role",
+          "help": "ARIA attributes must be used as specified for the element's role",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-conditional-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-deprecated-role",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure elements do not use deprecated roles",
+          "help": "Deprecated ARIA roles must not be used",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-deprecated-role?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable"
+              ],
+              "html": "<div class=\"contact-unavailable glass-surface\" role=\"status\">"
+            }
+          ]
+        },
+        {
+          "id": "aria-hidden-body",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.1.3.1",
+            "EN-9.4.1.2",
+            "RGAA-10.8.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag131",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure aria-hidden=\"true\" is not present on the document body.",
+          "help": "aria-hidden=\"true\" must not be present on the document body",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-hidden-body?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "body"
+              ],
+              "html": "<body>"
+            }
+          ]
+        },
+        {
+          "id": "aria-hidden-focus",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-10.8.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+          "help": "ARIA hidden element must not be focusable or contain focusable elements",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-hidden-focus?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".ambient"
+              ],
+              "html": "<div class=\"ambient ambient--dark\" aria-hidden=\"true\"><i></i><i></i><i></i><b></b></div>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary > svg[width=\"18\"][height=\"18\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable > svg[width=\"20\"][height=\"20\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 6h16v12H4zM4 7l8 6 8-6\"></path></svg>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".custom-cursor"
+              ],
+              "html": "<span class=\"custom-cursor\" aria-hidden=\"true\"><i></i></span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__cta > svg[width=\"18\"][height=\"18\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".orbital-art"
+              ],
+              "html": "<div class=\"orbital-art orbital-art--small\" aria-hidden=\"true\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle > svg[width=\"20\"][height=\"20\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 15.2A8 8 0 0 1 8.8 4 8 8 0 1 0 20 15.2Z\"></path></svg>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "svg[width=\"24\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg>"
+            }
+          ]
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure ARIA attributes are not prohibited for an element's role",
+          "help": "Elements must only use permitted ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-prohibited-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-required-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure elements with ARIA roles have all required ARIA attributes",
+          "help": "Required ARIA attributes must be provided",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-required-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable"
+              ],
+              "html": "<div class=\"contact-unavailable glass-surface\" role=\"status\">"
+            }
+          ]
+        },
+        {
+          "id": "aria-roles",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure all elements with a role attribute use a valid value",
+          "help": "ARIA roles used must conform to valid values",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-roles?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable"
+              ],
+              "html": "<div class=\"contact-unavailable glass-surface\" role=\"status\">"
+            }
+          ]
+        },
+        {
+          "id": "aria-valid-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure attributes that begin with aria- are valid ARIA attributes",
+          "help": "ARIA attributes must conform to valid names",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-valid-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure all ARIA attributes have valid values",
+          "help": "ARIA attributes must conform to valid values",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-valid-attr-value?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.12",
+            "cat.structure",
+            "wcag1412",
+            "wcag21aa"
+          ],
+          "description": "Ensure that text spacing set through style attributes can be adjusted with custom stylesheets",
+          "help": "Inline text spacing must be adjustable with custom stylesheets",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/avoid-inline-spacing?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-intro"
+              ],
+              "html": "<div class=\"reveal contact-intro is-revealed\" style=\"--delay: 0ms;\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable-layout > .reveal:nth-child(2)"
+              ],
+              "html": "<div class=\"reveal \" style=\"--delay: 100ms;\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__description"
+              ],
+              "html": "<div class=\"reveal page-banner__description glass-surface glass-surface--dark is-revealed\" style=\"--delay: 120ms;\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__grid > .is-revealed.reveal:nth-child(1)"
+              ],
+              "html": "<div class=\"reveal is-revealed\" style=\"--delay: 0ms;\"><p class=\"eyebrow\"><span></span>Contato</p><h1>Vamos dar contexto ao que vem depois.</h1></div>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"light\" data-theme-source=\"manual\" style=\"color-scheme: light;\">"
+            }
+          ]
+        },
+        {
+          "id": "button-name",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-11.9.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.name-role-value",
+            "section508",
+            "section508.22.a",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure buttons have discernible text",
+          "help": "Buttons must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/button-name?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            }
+          ]
+        },
+        {
+          "id": "bypass",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.2.4.1",
+            "RGAA-12.7.1",
+            "RGAAv4",
+            "TT9.a",
+            "TTv5",
+            "cat.keyboard",
+            "section508",
+            "section508.22.o",
+            "wcag241",
+            "wcag2a"
+          ],
+          "description": "Ensure each page has at least one mechanism for a user to bypass navigation and jump straight to the content",
+          "help": "Page must have means to bypass repeated blocks",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/bypass?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"light\" data-theme-source=\"manual\" style=\"color-scheme: light;\">"
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "RGAA-3.2.1",
+            "RGAAv4",
+            "TT13.c",
+            "TTv5",
+            "cat.color",
+            "wcag143",
+            "wcag2aa"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button button--secondary \">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-intro > .eyebrow"
+              ],
+              "html": "<p class=\"eyebrow\"><span></span>Contato em preparação</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable > div > p"
+              ],
+              "html": "<p>Esta página será atualizada quando a DevClub fornecer um e-mail, telefone, mensageria ou endpoint oficial para o recebimento seguro de mensagens.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__bottom > p:nth-child(1)"
+              ],
+              "html": "<p>© 2026 DevClub. Conteúdo em desenvolvimento.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__bottom > p:nth-child(2)"
+              ],
+              "html": "<p>Brasil <span></span> Tecnologia com intenção</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2) > span"
+              ],
+              "html": "<span>Club</span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2)"
+              ],
+              "html": "<span>Dev<span>Club</span></span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > p"
+              ],
+              "html": "<p>Tecnologia e produtos digitais feitos em colaboração.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2) > span"
+              ],
+              "html": "<span>Club</span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2)"
+              ],
+              "html": "<span>Dev<span>Club</span></span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__description > p"
+              ],
+              "html": "<p>O canal digital de contato da DevClub ainda não foi publicado. Assim que houver um destino oficial, este espaço receberá um formulário seguro.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__description > span"
+              ],
+              "html": "<span>Canal de contato em configuração</span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__grid > .is-revealed.reveal:nth-child(1) > .eyebrow"
+              ],
+              "html": "<p class=\"eyebrow\"><span></span>Contato</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "div:nth-child(3) > .footer__label"
+              ],
+              "html": "<p class=\"footer__label\">Próximo passo</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "div:nth-child(3) > p:nth-child(2)"
+              ],
+              "html": "<p>Tem algo em construção? Podemos começar pelo contexto.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "h2"
+              ],
+              "html": "<h2>Este canal será aberto com um destino oficial.</h2>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "h3"
+              ],
+              "html": "<h3>Envio indisponível no momento</h3>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > .footer__label"
+              ],
+              "html": "<p class=\"footer__label\">Explorar</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\">Soluções</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "p:nth-child(3)"
+              ],
+              "html": "<p>Para não receber informações sem um canal autorizado, a DevClub não exibe um formulário de envio nesta etapa.</p>"
+            }
+          ]
+        },
+        {
+          "id": "document-title",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.2.4.2",
+            "RGAA-8.5.1",
+            "RGAAv4",
+            "TT12.a",
+            "TTv5",
+            "cat.text-alternatives",
+            "wcag242",
+            "wcag2a"
+          ],
+          "description": "Ensure each HTML document contains a non-empty <title> element",
+          "help": "Documents must have <title> element to aid in navigation",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/document-title?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"light\" data-theme-source=\"manual\" style=\"color-scheme: light;\">"
+            }
+          ]
+        },
+        {
+          "id": "html-has-lang",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.3.1.1",
+            "RGAA-8.3.1",
+            "RGAAv4",
+            "TT11.a",
+            "TTv5",
+            "cat.language",
+            "wcag2a",
+            "wcag311"
+          ],
+          "description": "Ensure every HTML document has a lang attribute",
+          "help": "<html> element must have a lang attribute",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/html-has-lang?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"light\" data-theme-source=\"manual\" style=\"color-scheme: light;\">"
+            }
+          ]
+        },
+        {
+          "id": "html-lang-valid",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.3.1.1",
+            "RGAA-8.4.1",
+            "RGAAv4",
+            "TT11.a",
+            "TTv5",
+            "cat.language",
+            "wcag2a",
+            "wcag311"
+          ],
+          "description": "Ensure the lang attribute of the <html> element has a valid value",
+          "help": "<html> element must have a valid value for the lang attribute",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/html-lang-valid?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"light\" data-theme-source=\"manual\" style=\"color-scheme: light;\">"
+            }
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "RGAA-6.2.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.name-role-value",
+            "section508",
+            "section508.22.a",
+            "wcag244",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure links have discernible text",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/link-name?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button button--secondary \">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".skip-link"
+              ],
+              "html": "<a class=\"skip-link\" href=\"#conteudo\">Pular para o conteúdo</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\">Soluções</a>"
+            }
+          ]
+        },
+        {
+          "id": "meta-viewport",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.4",
+            "RGAA-10.4.2",
+            "RGAAv4",
+            "cat.sensory-and-visual-cues",
+            "wcag144",
+            "wcag2aa"
+          ],
+          "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+          "help": "Zooming and scaling must not be disabled",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/meta-viewport?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "meta[name=\"viewport\"]"
+              ],
+              "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">"
+            }
+          ]
+        },
+        {
+          "id": "nested-interactive",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.keyboard",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+          "help": "Interactive controls must not be nested",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/nested-interactive?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            }
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": null,
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "wcag22aa",
+            "wcag258"
+          ],
+          "description": "Ensure touch targets have sufficient size and space",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/target-size?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button button--secondary \">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".skip-link"
+              ],
+              "html": "<a class=\"skip-link\" href=\"#conteudo\">Pular para o conteúdo</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\">Soluções</a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/contato",
+      "viewport": "desktop-1440",
+      "state": "publico-sem-endpoint",
+      "theme": "light",
+      "testEngine": {
+        "name": "axe-core",
+        "version": "4.12.1"
+      },
+      "testEnvironment": {
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "windowWidth": 1440,
+        "windowHeight": 1000,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "RGAA-3.2.1",
+            "RGAAv4",
+            "TT13.c",
+            "TTv5",
+            "cat.color",
+            "wcag143",
+            "wcag2aa"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "impact": "serious",
+              "target": [
+                ".page-banner__description > p"
+              ],
+              "html": "<p>O canal digital de contato da DevClub ainda não foi publicado. Assim que houver um destino oficial, este espaço receberá um formulário seguro.</p>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure an element's role supports its ARIA attributes",
+          "help": "Elements must only use supported ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-allowed-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav"
+              ],
+              "html": "<nav class=\"nav nav--desktop\" aria-label=\"Navegação principal\"><a href=\"/sobre\" class=\"\">Sobre</a><a href=\"/solucoes\" class=\"\">Soluções</a><a href=\"/equipe\" class=\"\">Equipe</a><a href=\"/projetos\" class=\"\">Projetos</a></nav>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema escuro\" title=\"Ativar tema escuro\" data-current-theme=\"light\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-conditional-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure ARIA attributes are used as described in the specification of the element's role",
+          "help": "ARIA attributes must be used as specified for the element's role",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-conditional-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav"
+              ],
+              "html": "<nav class=\"nav nav--desktop\" aria-label=\"Navegação principal\"><a href=\"/sobre\" class=\"\">Sobre</a><a href=\"/solucoes\" class=\"\">Soluções</a><a href=\"/equipe\" class=\"\">Equipe</a><a href=\"/projetos\" class=\"\">Projetos</a></nav>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema escuro\" title=\"Ativar tema escuro\" data-current-theme=\"light\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-deprecated-role",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure elements do not use deprecated roles",
+          "help": "Deprecated ARIA roles must not be used",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-deprecated-role?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable"
+              ],
+              "html": "<div class=\"contact-unavailable glass-surface\" role=\"status\">"
+            }
+          ]
+        },
+        {
+          "id": "aria-hidden-body",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.1.3.1",
+            "EN-9.4.1.2",
+            "RGAA-10.8.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag131",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure aria-hidden=\"true\" is not present on the document body.",
+          "help": "aria-hidden=\"true\" must not be present on the document body",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-hidden-body?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "body"
+              ],
+              "html": "<body>"
+            }
+          ]
+        },
+        {
+          "id": "aria-hidden-focus",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-10.8.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+          "help": "ARIA hidden element must not be focusable or contain focusable elements",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-hidden-focus?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".ambient"
+              ],
+              "html": "<div class=\"ambient ambient--dark\" aria-hidden=\"true\"><i></i><i></i><i></i><b></b></div>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary > svg[width=\"18\"][height=\"18\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable > svg[width=\"20\"][height=\"20\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 6h16v12H4zM4 7l8 6 8-6\"></path></svg>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".custom-cursor"
+              ],
+              "html": "<span class=\"custom-cursor\" aria-hidden=\"true\"><i></i></span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__cta > svg[width=\"18\"][height=\"18\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".orbital-art"
+              ],
+              "html": "<div class=\"orbital-art orbital-art--small\" aria-hidden=\"true\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle > svg[width=\"20\"][height=\"20\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 15.2A8 8 0 0 1 8.8 4 8 8 0 1 0 20 15.2Z\"></path></svg>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "svg[width=\"24\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg>"
+            }
+          ]
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure ARIA attributes are not prohibited for an element's role",
+          "help": "Elements must only use permitted ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-prohibited-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav"
+              ],
+              "html": "<nav class=\"nav nav--desktop\" aria-label=\"Navegação principal\"><a href=\"/sobre\" class=\"\">Sobre</a><a href=\"/solucoes\" class=\"\">Soluções</a><a href=\"/equipe\" class=\"\">Equipe</a><a href=\"/projetos\" class=\"\">Projetos</a></nav>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema escuro\" title=\"Ativar tema escuro\" data-current-theme=\"light\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-required-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure elements with ARIA roles have all required ARIA attributes",
+          "help": "Required ARIA attributes must be provided",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-required-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable"
+              ],
+              "html": "<div class=\"contact-unavailable glass-surface\" role=\"status\">"
+            }
+          ]
+        },
+        {
+          "id": "aria-roles",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure all elements with a role attribute use a valid value",
+          "help": "ARIA roles used must conform to valid values",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-roles?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable"
+              ],
+              "html": "<div class=\"contact-unavailable glass-surface\" role=\"status\">"
+            }
+          ]
+        },
+        {
+          "id": "aria-valid-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure attributes that begin with aria- are valid ARIA attributes",
+          "help": "ARIA attributes must conform to valid names",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-valid-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav"
+              ],
+              "html": "<nav class=\"nav nav--desktop\" aria-label=\"Navegação principal\"><a href=\"/sobre\" class=\"\">Sobre</a><a href=\"/solucoes\" class=\"\">Soluções</a><a href=\"/equipe\" class=\"\">Equipe</a><a href=\"/projetos\" class=\"\">Projetos</a></nav>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema escuro\" title=\"Ativar tema escuro\" data-current-theme=\"light\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure all ARIA attributes have valid values",
+          "help": "ARIA attributes must conform to valid values",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-valid-attr-value?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav"
+              ],
+              "html": "<nav class=\"nav nav--desktop\" aria-label=\"Navegação principal\"><a href=\"/sobre\" class=\"\">Sobre</a><a href=\"/solucoes\" class=\"\">Soluções</a><a href=\"/equipe\" class=\"\">Equipe</a><a href=\"/projetos\" class=\"\">Projetos</a></nav>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema escuro\" title=\"Ativar tema escuro\" data-current-theme=\"light\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.12",
+            "cat.structure",
+            "wcag1412",
+            "wcag21aa"
+          ],
+          "description": "Ensure that text spacing set through style attributes can be adjusted with custom stylesheets",
+          "help": "Inline text spacing must be adjustable with custom stylesheets",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/avoid-inline-spacing?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-intro"
+              ],
+              "html": "<div class=\"reveal contact-intro is-revealed\" style=\"--delay: 0ms;\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable-layout > .reveal.is-revealed:nth-child(2)"
+              ],
+              "html": "<div class=\"reveal is-revealed\" style=\"--delay: 100ms;\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__description"
+              ],
+              "html": "<div class=\"reveal page-banner__description glass-surface glass-surface--dark is-revealed\" style=\"--delay: 120ms;\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__grid > .reveal.is-revealed:nth-child(1)"
+              ],
+              "html": "<div class=\"reveal is-revealed\" style=\"--delay: 0ms;\"><p class=\"eyebrow\"><span></span>Contato</p><h1>Vamos dar contexto ao que vem depois.</h1></div>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"light\" data-theme-source=\"manual\" style=\"color-scheme: light;\">"
+            }
+          ]
+        },
+        {
+          "id": "button-name",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-11.9.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.name-role-value",
+            "section508",
+            "section508.22.a",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure buttons have discernible text",
+          "help": "Buttons must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/button-name?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema escuro\" title=\"Ativar tema escuro\" data-current-theme=\"light\">"
+            }
+          ]
+        },
+        {
+          "id": "bypass",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.2.4.1",
+            "RGAA-12.7.1",
+            "RGAAv4",
+            "TT9.a",
+            "TTv5",
+            "cat.keyboard",
+            "section508",
+            "section508.22.o",
+            "wcag241",
+            "wcag2a"
+          ],
+          "description": "Ensure each page has at least one mechanism for a user to bypass navigation and jump straight to the content",
+          "help": "Page must have means to bypass repeated blocks",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/bypass?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"light\" data-theme-source=\"manual\" style=\"color-scheme: light;\">"
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "RGAA-3.2.1",
+            "RGAAv4",
+            "TT13.c",
+            "TTv5",
+            "cat.color",
+            "wcag143",
+            "wcag2aa"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button button--secondary \">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-intro > .eyebrow"
+              ],
+              "html": "<p class=\"eyebrow\"><span></span>Contato em preparação</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable > div > p"
+              ],
+              "html": "<p>Esta página será atualizada quando a DevClub fornecer um e-mail, telefone, mensageria ou endpoint oficial para o recebimento seguro de mensagens.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__bottom > p:nth-child(1)"
+              ],
+              "html": "<p>© 2026 DevClub. Conteúdo em desenvolvimento.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__bottom > p:nth-child(2)"
+              ],
+              "html": "<p>Brasil <span></span> Tecnologia com intenção</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2) > span"
+              ],
+              "html": "<span>Club</span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2)"
+              ],
+              "html": "<span>Dev<span>Club</span></span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > p"
+              ],
+              "html": "<p>Tecnologia e produtos digitais feitos em colaboração.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__cta"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button  header__cta\">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2) > span"
+              ],
+              "html": "<span>Club</span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2)"
+              ],
+              "html": "<span>Dev<span>Club</span></span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\" class=\"\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\" class=\"\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\" class=\"\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"\">Soluções</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__description > span"
+              ],
+              "html": "<span>Canal de contato em configuração</span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__grid > .reveal.is-revealed:nth-child(1) > .eyebrow"
+              ],
+              "html": "<p class=\"eyebrow\"><span></span>Contato</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "div:nth-child(3) > .footer__label"
+              ],
+              "html": "<p class=\"footer__label\">Próximo passo</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "div:nth-child(3) > p:nth-child(2)"
+              ],
+              "html": "<p>Tem algo em construção? Podemos começar pelo contexto.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "h1"
+              ],
+              "html": "<h1>Vamos dar contexto ao que vem depois.</h1>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "h2"
+              ],
+              "html": "<h2>Este canal será aberto com um destino oficial.</h2>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "h3"
+              ],
+              "html": "<h3>Envio indisponível no momento</h3>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > .footer__label"
+              ],
+              "html": "<p class=\"footer__label\">Explorar</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\">Soluções</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "p:nth-child(3)"
+              ],
+              "html": "<p>Para não receber informações sem um canal autorizado, a DevClub não exibe um formulário de envio nesta etapa.</p>"
+            }
+          ]
+        },
+        {
+          "id": "document-title",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.2.4.2",
+            "RGAA-8.5.1",
+            "RGAAv4",
+            "TT12.a",
+            "TTv5",
+            "cat.text-alternatives",
+            "wcag242",
+            "wcag2a"
+          ],
+          "description": "Ensure each HTML document contains a non-empty <title> element",
+          "help": "Documents must have <title> element to aid in navigation",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/document-title?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"light\" data-theme-source=\"manual\" style=\"color-scheme: light;\">"
+            }
+          ]
+        },
+        {
+          "id": "html-has-lang",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.3.1.1",
+            "RGAA-8.3.1",
+            "RGAAv4",
+            "TT11.a",
+            "TTv5",
+            "cat.language",
+            "wcag2a",
+            "wcag311"
+          ],
+          "description": "Ensure every HTML document has a lang attribute",
+          "help": "<html> element must have a lang attribute",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/html-has-lang?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"light\" data-theme-source=\"manual\" style=\"color-scheme: light;\">"
+            }
+          ]
+        },
+        {
+          "id": "html-lang-valid",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.3.1.1",
+            "RGAA-8.4.1",
+            "RGAAv4",
+            "TT11.a",
+            "TTv5",
+            "cat.language",
+            "wcag2a",
+            "wcag311"
+          ],
+          "description": "Ensure the lang attribute of the <html> element has a valid value",
+          "help": "<html> element must have a valid value for the lang attribute",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/html-lang-valid?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"light\" data-theme-source=\"manual\" style=\"color-scheme: light;\">"
+            }
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "RGAA-6.2.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.name-role-value",
+            "section508",
+            "section508.22.a",
+            "wcag244",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure links have discernible text",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/link-name?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button button--secondary \">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__cta"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button  header__cta\">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\" class=\"\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\" class=\"\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\" class=\"\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"\">Soluções</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".skip-link"
+              ],
+              "html": "<a class=\"skip-link\" href=\"#conteudo\">Pular para o conteúdo</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\">Soluções</a>"
+            }
+          ]
+        },
+        {
+          "id": "meta-viewport",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.4",
+            "RGAA-10.4.2",
+            "RGAAv4",
+            "cat.sensory-and-visual-cues",
+            "wcag144",
+            "wcag2aa"
+          ],
+          "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+          "help": "Zooming and scaling must not be disabled",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/meta-viewport?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "meta[name=\"viewport\"]"
+              ],
+              "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">"
+            }
+          ]
+        },
+        {
+          "id": "nested-interactive",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.keyboard",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+          "help": "Interactive controls must not be nested",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/nested-interactive?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema escuro\" title=\"Ativar tema escuro\" data-current-theme=\"light\">"
+            }
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": null,
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "wcag22aa",
+            "wcag258"
+          ],
+          "description": "Ensure touch targets have sufficient size and space",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/target-size?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button button--secondary \">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__cta"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button  header__cta\">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\" class=\"\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\" class=\"\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\" class=\"\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"\">Soluções</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".skip-link"
+              ],
+              "html": "<a class=\"skip-link\" href=\"#conteudo\">Pular para o conteúdo</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema escuro\" title=\"Ativar tema escuro\" data-current-theme=\"light\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\">Soluções</a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/contato",
+      "viewport": "mobile-360",
+      "state": "publico-sem-endpoint",
+      "theme": "dark",
+      "testEngine": {
+        "name": "axe-core",
+        "version": "4.12.1"
+      },
+      "testEnvironment": {
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "windowWidth": 360,
+        "windowHeight": 800,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "RGAA-3.2.1",
+            "RGAAv4",
+            "TT13.c",
+            "TTv5",
+            "cat.color",
+            "wcag143",
+            "wcag2aa"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "impact": "serious",
+              "target": [
+                "h1"
+              ],
+              "html": "<h1>Vamos dar contexto ao que vem depois.</h1>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure an element's role supports its ARIA attributes",
+          "help": "Elements must only use supported ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-allowed-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-conditional-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure ARIA attributes are used as described in the specification of the element's role",
+          "help": "ARIA attributes must be used as specified for the element's role",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-conditional-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-deprecated-role",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure elements do not use deprecated roles",
+          "help": "Deprecated ARIA roles must not be used",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-deprecated-role?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable"
+              ],
+              "html": "<div class=\"contact-unavailable glass-surface\" role=\"status\">"
+            }
+          ]
+        },
+        {
+          "id": "aria-hidden-body",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.1.3.1",
+            "EN-9.4.1.2",
+            "RGAA-10.8.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag131",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure aria-hidden=\"true\" is not present on the document body.",
+          "help": "aria-hidden=\"true\" must not be present on the document body",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-hidden-body?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "body"
+              ],
+              "html": "<body>"
+            }
+          ]
+        },
+        {
+          "id": "aria-hidden-focus",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-10.8.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+          "help": "ARIA hidden element must not be focusable or contain focusable elements",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-hidden-focus?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".ambient"
+              ],
+              "html": "<div class=\"ambient ambient--dark\" aria-hidden=\"true\"><i></i><i></i><i></i><b></b></div>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary > svg[width=\"18\"][height=\"18\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable > svg[width=\"20\"][height=\"20\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 6h16v12H4zM4 7l8 6 8-6\"></path></svg>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".custom-cursor"
+              ],
+              "html": "<span class=\"custom-cursor\" aria-hidden=\"true\"><i></i></span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__cta > svg[width=\"18\"][height=\"18\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".orbital-art"
+              ],
+              "html": "<div class=\"orbital-art orbital-art--small\" aria-hidden=\"true\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle > svg[width=\"20\"][height=\"20\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "svg[width=\"24\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg>"
+            }
+          ]
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure ARIA attributes are not prohibited for an element's role",
+          "help": "Elements must only use permitted ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-prohibited-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-required-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure elements with ARIA roles have all required ARIA attributes",
+          "help": "Required ARIA attributes must be provided",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-required-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable"
+              ],
+              "html": "<div class=\"contact-unavailable glass-surface\" role=\"status\">"
+            }
+          ]
+        },
+        {
+          "id": "aria-roles",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure all elements with a role attribute use a valid value",
+          "help": "ARIA roles used must conform to valid values",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-roles?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable"
+              ],
+              "html": "<div class=\"contact-unavailable glass-surface\" role=\"status\">"
+            }
+          ]
+        },
+        {
+          "id": "aria-valid-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure attributes that begin with aria- are valid ARIA attributes",
+          "help": "ARIA attributes must conform to valid names",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-valid-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure all ARIA attributes have valid values",
+          "help": "ARIA attributes must conform to valid values",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-valid-attr-value?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.12",
+            "cat.structure",
+            "wcag1412",
+            "wcag21aa"
+          ],
+          "description": "Ensure that text spacing set through style attributes can be adjusted with custom stylesheets",
+          "help": "Inline text spacing must be adjustable with custom stylesheets",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/avoid-inline-spacing?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-intro"
+              ],
+              "html": "<div class=\"reveal contact-intro is-revealed\" style=\"--delay: 0ms;\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable-layout > .reveal:nth-child(2)"
+              ],
+              "html": "<div class=\"reveal \" style=\"--delay: 100ms;\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__description"
+              ],
+              "html": "<div class=\"reveal page-banner__description glass-surface glass-surface--dark is-revealed\" style=\"--delay: 120ms;\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__grid > .is-revealed.reveal:nth-child(1)"
+              ],
+              "html": "<div class=\"reveal is-revealed\" style=\"--delay: 0ms;\"><p class=\"eyebrow\"><span></span>Contato</p><h1>Vamos dar contexto ao que vem depois.</h1></div>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"dark\" data-theme-source=\"manual\" style=\"color-scheme: dark;\">"
+            }
+          ]
+        },
+        {
+          "id": "button-name",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-11.9.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.name-role-value",
+            "section508",
+            "section508.22.a",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure buttons have discernible text",
+          "help": "Buttons must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/button-name?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            }
+          ]
+        },
+        {
+          "id": "bypass",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.2.4.1",
+            "RGAA-12.7.1",
+            "RGAAv4",
+            "TT9.a",
+            "TTv5",
+            "cat.keyboard",
+            "section508",
+            "section508.22.o",
+            "wcag241",
+            "wcag2a"
+          ],
+          "description": "Ensure each page has at least one mechanism for a user to bypass navigation and jump straight to the content",
+          "help": "Page must have means to bypass repeated blocks",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/bypass?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"dark\" data-theme-source=\"manual\" style=\"color-scheme: dark;\">"
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "RGAA-3.2.1",
+            "RGAAv4",
+            "TT13.c",
+            "TTv5",
+            "cat.color",
+            "wcag143",
+            "wcag2aa"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button button--secondary \">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-intro > .eyebrow"
+              ],
+              "html": "<p class=\"eyebrow\"><span></span>Contato em preparação</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable > div > p"
+              ],
+              "html": "<p>Esta página será atualizada quando a DevClub fornecer um e-mail, telefone, mensageria ou endpoint oficial para o recebimento seguro de mensagens.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__bottom > p:nth-child(1)"
+              ],
+              "html": "<p>© 2026 DevClub. Conteúdo em desenvolvimento.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__bottom > p:nth-child(2)"
+              ],
+              "html": "<p>Brasil <span></span> Tecnologia com intenção</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2) > span"
+              ],
+              "html": "<span>Club</span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2)"
+              ],
+              "html": "<span>Dev<span>Club</span></span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > p"
+              ],
+              "html": "<p>Tecnologia e produtos digitais feitos em colaboração.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2) > span"
+              ],
+              "html": "<span>Club</span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2)"
+              ],
+              "html": "<span>Dev<span>Club</span></span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__description > p"
+              ],
+              "html": "<p>O canal digital de contato da DevClub ainda não foi publicado. Assim que houver um destino oficial, este espaço receberá um formulário seguro.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__description > span"
+              ],
+              "html": "<span>Canal de contato em configuração</span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__grid > .is-revealed.reveal:nth-child(1) > .eyebrow"
+              ],
+              "html": "<p class=\"eyebrow\"><span></span>Contato</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "div:nth-child(3) > .footer__label"
+              ],
+              "html": "<p class=\"footer__label\">Próximo passo</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "div:nth-child(3) > p:nth-child(2)"
+              ],
+              "html": "<p>Tem algo em construção? Podemos começar pelo contexto.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "h2"
+              ],
+              "html": "<h2>Este canal será aberto com um destino oficial.</h2>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "h3"
+              ],
+              "html": "<h3>Envio indisponível no momento</h3>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > .footer__label"
+              ],
+              "html": "<p class=\"footer__label\">Explorar</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\">Soluções</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "p:nth-child(3)"
+              ],
+              "html": "<p>Para não receber informações sem um canal autorizado, a DevClub não exibe um formulário de envio nesta etapa.</p>"
+            }
+          ]
+        },
+        {
+          "id": "document-title",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.2.4.2",
+            "RGAA-8.5.1",
+            "RGAAv4",
+            "TT12.a",
+            "TTv5",
+            "cat.text-alternatives",
+            "wcag242",
+            "wcag2a"
+          ],
+          "description": "Ensure each HTML document contains a non-empty <title> element",
+          "help": "Documents must have <title> element to aid in navigation",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/document-title?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"dark\" data-theme-source=\"manual\" style=\"color-scheme: dark;\">"
+            }
+          ]
+        },
+        {
+          "id": "html-has-lang",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.3.1.1",
+            "RGAA-8.3.1",
+            "RGAAv4",
+            "TT11.a",
+            "TTv5",
+            "cat.language",
+            "wcag2a",
+            "wcag311"
+          ],
+          "description": "Ensure every HTML document has a lang attribute",
+          "help": "<html> element must have a lang attribute",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/html-has-lang?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"dark\" data-theme-source=\"manual\" style=\"color-scheme: dark;\">"
+            }
+          ]
+        },
+        {
+          "id": "html-lang-valid",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.3.1.1",
+            "RGAA-8.4.1",
+            "RGAAv4",
+            "TT11.a",
+            "TTv5",
+            "cat.language",
+            "wcag2a",
+            "wcag311"
+          ],
+          "description": "Ensure the lang attribute of the <html> element has a valid value",
+          "help": "<html> element must have a valid value for the lang attribute",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/html-lang-valid?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"dark\" data-theme-source=\"manual\" style=\"color-scheme: dark;\">"
+            }
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "RGAA-6.2.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.name-role-value",
+            "section508",
+            "section508.22.a",
+            "wcag244",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure links have discernible text",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/link-name?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button button--secondary \">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".skip-link"
+              ],
+              "html": "<a class=\"skip-link\" href=\"#conteudo\">Pular para o conteúdo</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\">Soluções</a>"
+            }
+          ]
+        },
+        {
+          "id": "meta-viewport",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.4",
+            "RGAA-10.4.2",
+            "RGAAv4",
+            "cat.sensory-and-visual-cues",
+            "wcag144",
+            "wcag2aa"
+          ],
+          "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+          "help": "Zooming and scaling must not be disabled",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/meta-viewport?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "meta[name=\"viewport\"]"
+              ],
+              "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">"
+            }
+          ]
+        },
+        {
+          "id": "nested-interactive",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.keyboard",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+          "help": "Interactive controls must not be nested",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/nested-interactive?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            }
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": null,
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "wcag22aa",
+            "wcag258"
+          ],
+          "description": "Ensure touch targets have sufficient size and space",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/target-size?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button button--secondary \">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".menu-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"menu-toggle\" aria-label=\"Abrir menu\" aria-expanded=\"false\" aria-controls=\"mobile-menu\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".skip-link"
+              ],
+              "html": "<a class=\"skip-link\" href=\"#conteudo\">Pular para o conteúdo</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\">Soluções</a>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/contato",
+      "viewport": "desktop-1440",
+      "state": "publico-sem-endpoint",
+      "theme": "dark",
+      "testEngine": {
+        "name": "axe-core",
+        "version": "4.12.1"
+      },
+      "testEnvironment": {
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "windowWidth": 1440,
+        "windowHeight": 1000,
+        "orientationAngle": 0,
+        "orientationType": "landscape-primary"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "RGAA-3.2.1",
+            "RGAAv4",
+            "TT13.c",
+            "TTv5",
+            "cat.color",
+            "wcag143",
+            "wcag2aa"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "impact": "serious",
+              "target": [
+                ".page-banner__description > p"
+              ],
+              "html": "<p>O canal digital de contato da DevClub ainda não foi publicado. Assim que houver um destino oficial, este espaço receberá um formulário seguro.</p>",
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure an element's role supports its ARIA attributes",
+          "help": "Elements must only use supported ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-allowed-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav"
+              ],
+              "html": "<nav class=\"nav nav--desktop\" aria-label=\"Navegação principal\"><a href=\"/sobre\" class=\"\">Sobre</a><a href=\"/solucoes\" class=\"\">Soluções</a><a href=\"/equipe\" class=\"\">Equipe</a><a href=\"/projetos\" class=\"\">Projetos</a></nav>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema claro\" title=\"Ativar tema claro\" data-current-theme=\"dark\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-conditional-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure ARIA attributes are used as described in the specification of the element's role",
+          "help": "ARIA attributes must be used as specified for the element's role",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-conditional-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav"
+              ],
+              "html": "<nav class=\"nav nav--desktop\" aria-label=\"Navegação principal\"><a href=\"/sobre\" class=\"\">Sobre</a><a href=\"/solucoes\" class=\"\">Soluções</a><a href=\"/equipe\" class=\"\">Equipe</a><a href=\"/projetos\" class=\"\">Projetos</a></nav>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema claro\" title=\"Ativar tema claro\" data-current-theme=\"dark\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-deprecated-role",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure elements do not use deprecated roles",
+          "help": "Deprecated ARIA roles must not be used",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-deprecated-role?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable"
+              ],
+              "html": "<div class=\"contact-unavailable glass-surface\" role=\"status\">"
+            }
+          ]
+        },
+        {
+          "id": "aria-hidden-body",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.1.3.1",
+            "EN-9.4.1.2",
+            "RGAA-10.8.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag131",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure aria-hidden=\"true\" is not present on the document body.",
+          "help": "aria-hidden=\"true\" must not be present on the document body",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-hidden-body?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "body"
+              ],
+              "html": "<body>"
+            }
+          ]
+        },
+        {
+          "id": "aria-hidden-focus",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-10.8.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+          "help": "ARIA hidden element must not be focusable or contain focusable elements",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-hidden-focus?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".ambient"
+              ],
+              "html": "<div class=\"ambient ambient--dark\" aria-hidden=\"true\"><i></i><i></i><i></i><b></b></div>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary > svg[width=\"18\"][height=\"18\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable > svg[width=\"20\"][height=\"20\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 6h16v12H4zM4 7l8 6 8-6\"></path></svg>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".custom-cursor"
+              ],
+              "html": "<span class=\"custom-cursor\" aria-hidden=\"true\"><i></i></span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__cta > svg[width=\"18\"][height=\"18\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".orbital-art"
+              ],
+              "html": "<div class=\"orbital-art orbital-art--small\" aria-hidden=\"true\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle > svg[width=\"20\"][height=\"20\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "svg[width=\"24\"]"
+              ],
+              "html": "<svg aria-hidden=\"true\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 7h16M4 12h16M4 17h16\"></path></svg>"
+            }
+          ]
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure ARIA attributes are not prohibited for an element's role",
+          "help": "Elements must only use permitted ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-prohibited-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav"
+              ],
+              "html": "<nav class=\"nav nav--desktop\" aria-label=\"Navegação principal\"><a href=\"/sobre\" class=\"\">Sobre</a><a href=\"/solucoes\" class=\"\">Soluções</a><a href=\"/equipe\" class=\"\">Equipe</a><a href=\"/projetos\" class=\"\">Projetos</a></nav>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema claro\" title=\"Ativar tema claro\" data-current-theme=\"dark\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-required-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure elements with ARIA roles have all required ARIA attributes",
+          "help": "Required ARIA attributes must be provided",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-required-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable"
+              ],
+              "html": "<div class=\"contact-unavailable glass-surface\" role=\"status\">"
+            }
+          ]
+        },
+        {
+          "id": "aria-roles",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure all elements with a role attribute use a valid value",
+          "help": "ARIA roles used must conform to valid values",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-roles?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable"
+              ],
+              "html": "<div class=\"contact-unavailable glass-surface\" role=\"status\">"
+            }
+          ]
+        },
+        {
+          "id": "aria-valid-attr",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure attributes that begin with aria- are valid ARIA attributes",
+          "help": "ARIA attributes must conform to valid names",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-valid-attr?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav"
+              ],
+              "html": "<nav class=\"nav nav--desktop\" aria-label=\"Navegação principal\"><a href=\"/sobre\" class=\"\">Sobre</a><a href=\"/solucoes\" class=\"\">Soluções</a><a href=\"/equipe\" class=\"\">Equipe</a><a href=\"/projetos\" class=\"\">Projetos</a></nav>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema claro\" title=\"Ativar tema claro\" data-current-theme=\"dark\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "cat.aria",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure all ARIA attributes have valid values",
+          "help": "ARIA attributes must conform to valid values",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-valid-attr-value?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav"
+              ],
+              "html": "<nav class=\"nav nav--desktop\" aria-label=\"Navegação principal\"><a href=\"/sobre\" class=\"\">Sobre</a><a href=\"/solucoes\" class=\"\">Soluções</a><a href=\"/equipe\" class=\"\">Equipe</a><a href=\"/projetos\" class=\"\">Projetos</a></nav>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema claro\" title=\"Ativar tema claro\" data-current-theme=\"dark\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"]"
+              ],
+              "html": "<nav aria-label=\"Links do rodapé\"><p class=\"footer__label\">Explorar</p><a href=\"/sobre\">Sobre</a><a href=\"/solucoes\">Soluções</a><a href=\"/equipe\">Equipe</a><a href=\"/projetos\">Projetos</a></nav>"
+            }
+          ]
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.12",
+            "cat.structure",
+            "wcag1412",
+            "wcag21aa"
+          ],
+          "description": "Ensure that text spacing set through style attributes can be adjusted with custom stylesheets",
+          "help": "Inline text spacing must be adjustable with custom stylesheets",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/avoid-inline-spacing?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".contact-intro"
+              ],
+              "html": "<div class=\"reveal contact-intro is-revealed\" style=\"--delay: 0ms;\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable-layout > .reveal.is-revealed:nth-child(2)"
+              ],
+              "html": "<div class=\"reveal is-revealed\" style=\"--delay: 100ms;\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__description"
+              ],
+              "html": "<div class=\"reveal page-banner__description glass-surface glass-surface--dark is-revealed\" style=\"--delay: 120ms;\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__grid > .reveal.is-revealed:nth-child(1)"
+              ],
+              "html": "<div class=\"reveal is-revealed\" style=\"--delay: 0ms;\"><p class=\"eyebrow\"><span></span>Contato</p><h1>Vamos dar contexto ao que vem depois.</h1></div>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"dark\" data-theme-source=\"manual\" style=\"color-scheme: dark;\">"
+            }
+          ]
+        },
+        {
+          "id": "button-name",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-11.9.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.name-role-value",
+            "section508",
+            "section508.22.a",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure buttons have discernible text",
+          "help": "Buttons must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/button-name?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema claro\" title=\"Ativar tema claro\" data-current-theme=\"dark\">"
+            }
+          ]
+        },
+        {
+          "id": "bypass",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.2.4.1",
+            "RGAA-12.7.1",
+            "RGAAv4",
+            "TT9.a",
+            "TTv5",
+            "cat.keyboard",
+            "section508",
+            "section508.22.o",
+            "wcag241",
+            "wcag2a"
+          ],
+          "description": "Ensure each page has at least one mechanism for a user to bypass navigation and jump straight to the content",
+          "help": "Page must have means to bypass repeated blocks",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/bypass?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"dark\" data-theme-source=\"manual\" style=\"color-scheme: dark;\">"
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "RGAA-3.2.1",
+            "RGAAv4",
+            "TT13.c",
+            "TTv5",
+            "cat.color",
+            "wcag143",
+            "wcag2aa"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button button--secondary \">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-intro > .eyebrow"
+              ],
+              "html": "<p class=\"eyebrow\"><span></span>Contato em preparação</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".contact-unavailable > div > p"
+              ],
+              "html": "<p>Esta página será atualizada quando a DevClub fornecer um e-mail, telefone, mensageria ou endpoint oficial para o recebimento seguro de mensagens.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__bottom > p:nth-child(1)"
+              ],
+              "html": "<p>© 2026 DevClub. Conteúdo em desenvolvimento.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__bottom > p:nth-child(2)"
+              ],
+              "html": "<p>Brasil <span></span> Tecnologia com intenção</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2) > span"
+              ],
+              "html": "<span>Club</span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2)"
+              ],
+              "html": "<span>Dev<span>Club</span></span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > p"
+              ],
+              "html": "<p>Tecnologia e produtos digitais feitos em colaboração.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__cta"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button  header__cta\">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2) > span"
+              ],
+              "html": "<span>Club</span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"] > span:nth-child(2)"
+              ],
+              "html": "<span>Dev<span>Club</span></span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\" class=\"\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\" class=\"\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\" class=\"\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"\">Soluções</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__description > span"
+              ],
+              "html": "<span>Canal de contato em configuração</span>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".page-banner__grid > .reveal.is-revealed:nth-child(1) > .eyebrow"
+              ],
+              "html": "<p class=\"eyebrow\"><span></span>Contato</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "div:nth-child(3) > .footer__label"
+              ],
+              "html": "<p class=\"footer__label\">Próximo passo</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "div:nth-child(3) > p:nth-child(2)"
+              ],
+              "html": "<p>Tem algo em construção? Podemos começar pelo contexto.</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "h1"
+              ],
+              "html": "<h1>Vamos dar contexto ao que vem depois.</h1>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "h2"
+              ],
+              "html": "<h2>Este canal será aberto com um destino oficial.</h2>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "h3"
+              ],
+              "html": "<h3>Envio indisponível no momento</h3>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > .footer__label"
+              ],
+              "html": "<p class=\"footer__label\">Explorar</p>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\">Soluções</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "p:nth-child(3)"
+              ],
+              "html": "<p>Para não receber informações sem um canal autorizado, a DevClub não exibe um formulário de envio nesta etapa.</p>"
+            }
+          ]
+        },
+        {
+          "id": "document-title",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.2.4.2",
+            "RGAA-8.5.1",
+            "RGAAv4",
+            "TT12.a",
+            "TTv5",
+            "cat.text-alternatives",
+            "wcag242",
+            "wcag2a"
+          ],
+          "description": "Ensure each HTML document contains a non-empty <title> element",
+          "help": "Documents must have <title> element to aid in navigation",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/document-title?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"dark\" data-theme-source=\"manual\" style=\"color-scheme: dark;\">"
+            }
+          ]
+        },
+        {
+          "id": "html-has-lang",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.3.1.1",
+            "RGAA-8.3.1",
+            "RGAAv4",
+            "TT11.a",
+            "TTv5",
+            "cat.language",
+            "wcag2a",
+            "wcag311"
+          ],
+          "description": "Ensure every HTML document has a lang attribute",
+          "help": "<html> element must have a lang attribute",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/html-has-lang?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"dark\" data-theme-source=\"manual\" style=\"color-scheme: dark;\">"
+            }
+          ]
+        },
+        {
+          "id": "html-lang-valid",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.3.1.1",
+            "RGAA-8.4.1",
+            "RGAAv4",
+            "TT11.a",
+            "TTv5",
+            "cat.language",
+            "wcag2a",
+            "wcag311"
+          ],
+          "description": "Ensure the lang attribute of the <html> element has a valid value",
+          "help": "<html> element must have a valid value for the lang attribute",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/html-lang-valid?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"pt-BR\" data-theme=\"dark\" data-theme-source=\"manual\" style=\"color-scheme: dark;\">"
+            }
+          ]
+        },
+        {
+          "id": "link-name",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.2.4.4",
+            "EN-9.4.1.2",
+            "RGAA-6.2.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.name-role-value",
+            "section508",
+            "section508.22.a",
+            "wcag244",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure links have discernible text",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/link-name?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button button--secondary \">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__cta"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button  header__cta\">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\" class=\"\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\" class=\"\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\" class=\"\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"\">Soluções</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".skip-link"
+              ],
+              "html": "<a class=\"skip-link\" href=\"#conteudo\">Pular para o conteúdo</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\">Soluções</a>"
+            }
+          ]
+        },
+        {
+          "id": "meta-viewport",
+          "impact": null,
+          "tags": [
+            "ACT",
+            "EN-301-549",
+            "EN-9.1.4.4",
+            "RGAA-10.4.2",
+            "RGAAv4",
+            "cat.sensory-and-visual-cues",
+            "wcag144",
+            "wcag2aa"
+          ],
+          "description": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+          "help": "Zooming and scaling must not be disabled",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/meta-viewport?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                "meta[name=\"viewport\"]"
+              ],
+              "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">"
+            }
+          ]
+        },
+        {
+          "id": "nested-interactive",
+          "impact": null,
+          "tags": [
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "RGAA-7.1.1",
+            "RGAAv4",
+            "TT6.a",
+            "TTv5",
+            "cat.keyboard",
+            "wcag2a",
+            "wcag412"
+          ],
+          "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+          "help": "Interactive controls must not be nested",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/nested-interactive?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema claro\" title=\"Ativar tema claro\" data-current-theme=\"dark\">"
+            }
+          ]
+        },
+        {
+          "id": "target-size",
+          "impact": null,
+          "tags": [
+            "cat.sensory-and-visual-cues",
+            "wcag22aa",
+            "wcag258"
+          ],
+          "description": "Ensure touch targets have sufficient size and space",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/target-size?application=playwright",
+          "nodes": [
+            {
+              "impact": null,
+              "target": [
+                ".button--secondary"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button button--secondary \">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".footer__top > div:nth-child(1) > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__cta"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"button  header__cta\">Ver soluções<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".header__inner > .logo[href=\"/\"][aria-label=\"DevClub, página inicial\"]"
+              ],
+              "html": "<a href=\"/\" class=\"logo\" aria-label=\"DevClub, página inicial\"><span class=\"logo__mark\"><i></i><i></i><i></i></span><span>Dev<span>Club</span></span></a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\" class=\"\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\" class=\"\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\" class=\"\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".nav > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\" class=\"\">Soluções</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".skip-link"
+              ],
+              "html": "<a class=\"skip-link\" href=\"#conteudo\">Pular para o conteúdo</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                ".theme-toggle"
+              ],
+              "html": "<button type=\"button\" class=\"theme-toggle  theme-toggle--desktop\" aria-label=\"Ativar tema claro\" title=\"Ativar tema claro\" data-current-theme=\"dark\">"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"equipe\"]"
+              ],
+              "html": "<a href=\"/equipe\">Equipe</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"projetos\"]"
+              ],
+              "html": "<a href=\"/projetos\">Projetos</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"sobre\"]"
+              ],
+              "html": "<a href=\"/sobre\">Sobre</a>"
+            },
+            {
+              "impact": null,
+              "target": [
+                "nav[aria-label=\"Links do rodapé\"] > a[href$=\"solucoes\"]"
+              ],
+              "html": "<a href=\"/solucoes\">Soluções</a>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "assertions": [
+    {
+      "name": "Contato público sem formulário, light, mobile-360",
+      "route": "/contato",
+      "viewport": "mobile-360",
+      "state": "publico-sem-endpoint",
+      "theme": "light",
+      "passed": true,
+      "details": {
+        "formCount": 0,
+        "statusCount": 1,
+        "statusText": "Envio indisponível no momentoEsta página será atualizada quando a DevClub fornecer um e-mail, telefone, mensageria ou endpoint oficial para o recebimento seguro de mensagens.",
+        "contactLinks": [],
+        "dataTheme": "light"
+      }
+    },
+    {
+      "name": "Contato público sem formulário, light, desktop-1440",
+      "route": "/contato",
+      "viewport": "desktop-1440",
+      "state": "publico-sem-endpoint",
+      "theme": "light",
+      "passed": true,
+      "details": {
+        "formCount": 0,
+        "statusCount": 1,
+        "statusText": "Envio indisponível no momentoEsta página será atualizada quando a DevClub fornecer um e-mail, telefone, mensageria ou endpoint oficial para o recebimento seguro de mensagens.",
+        "contactLinks": [],
+        "dataTheme": "light"
+      }
+    },
+    {
+      "name": "Contato público sem formulário, dark, mobile-360",
+      "route": "/contato",
+      "viewport": "mobile-360",
+      "state": "publico-sem-endpoint",
+      "theme": "dark",
+      "passed": true,
+      "details": {
+        "formCount": 0,
+        "statusCount": 1,
+        "statusText": "Envio indisponível no momentoEsta página será atualizada quando a DevClub fornecer um e-mail, telefone, mensageria ou endpoint oficial para o recebimento seguro de mensagens.",
+        "contactLinks": [],
+        "dataTheme": "dark"
+      }
+    },
+    {
+      "name": "Contato público sem formulário, dark, desktop-1440",
+      "route": "/contato",
+      "viewport": "desktop-1440",
+      "state": "publico-sem-endpoint",
+      "theme": "dark",
+      "passed": true,
+      "details": {
+        "formCount": 0,
+        "statusCount": 1,
+        "statusText": "Envio indisponível no momentoEsta página será atualizada quando a DevClub fornecer um e-mail, telefone, mensageria ou endpoint oficial para o recebimento seguro de mensagens.",
+        "contactLinks": [],
+        "dataTheme": "dark"
+      }
+    }
+  ],
+  "manualReviews": [
+    {
+      "id": "CONTACT-PUBLIC-DARK-BANNER-CONTRAST",
+      "title": "Contraste efetivo do banner e do vidro no contato público",
+      "outcome": "passed",
+      "ruleId": "color-contrast",
+      "sources": [
+        "contato público sem endpoint"
+      ],
+      "targets": [
+        "h1",
+        ".page-banner__description > p"
+      ],
+      "conclusion": "O pior caso calculado supera WCAG AA nos dois temas.",
+      "testedColors": [
+        {
+          "theme": "light",
+          "viewport": "mobile-360 e desktop-1440",
+          "target": "h1",
+          "foreground": "#F6F7F1",
+          "effectiveBackground": "#47502E",
+          "ratio": 7.98,
+          "required": 3
+        },
+        {
+          "theme": "dark",
+          "viewport": "mobile-360 e desktop-1440",
+          "target": "h1",
+          "foreground": "#F6F7F1",
+          "effectiveBackground": "#36401F",
+          "ratio": 10.21,
+          "required": 3
+        },
+        {
+          "theme": "light",
+          "viewport": "desktop-1440",
+          "target": ".page-banner__description > p",
+          "foreground": "#DADBD8",
+          "effectiveBackground": "#303524",
+          "ratio": 9.1,
+          "required": 4.5
+        },
+        {
+          "theme": "dark",
+          "viewport": "desktop-1440",
+          "target": ".page-banner__description > p",
+          "foreground": "#D5D6D4",
+          "effectiveBackground": "#171C10",
+          "ratio": 11.91,
+          "required": 4.5
+        }
+      ],
+      "method": "Composição alfa sRGB usando o extremo mais claro do gradiente, overlay radial, superfície de vidro e cor do texto.",
+      "evidence": [
+        "reports/accessibility/evidence/contato-publico-light-mobile-360-post-fix.png",
+        "reports/accessibility/evidence/contato-publico-dark-mobile-360-post-fix.png"
+      ]
+    }
+  ]
+}

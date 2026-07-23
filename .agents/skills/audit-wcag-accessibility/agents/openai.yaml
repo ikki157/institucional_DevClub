@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auditoria WCAG 2.2"
+  short_description: "Audite acessibilidade WCAG A e AA do site"
+  default_prompt: "Use $audit-wcag-accessibility para auditar todas as rotas públicas e gerar um relatório de acessibilidade em português."

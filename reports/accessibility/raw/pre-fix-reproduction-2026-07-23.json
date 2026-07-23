@@ -1,0 +1,791 @@
+{
+  "generatedAt": "2026-07-23T13:49:53.898Z",
+  "focus": [
+    {
+      "from": "/",
+      "to": "/sobre",
+      "activeTag": "body",
+      "activeText": "Pular para o conteúdoDevClubSobreSoluçõesEquipeProjetosVer soluçõesSobre a DevClubTecnologia feita p",
+      "title": "Sobre a DevClub — Tecnologia com intenção",
+      "heading": "Tecnologia feita para acompanhar o que muda."
+    },
+    {
+      "from": "/",
+      "to": "/solucoes",
+      "activeTag": "body",
+      "activeText": "Pular para o conteúdoDevClubSobreSoluçõesEquipeProjetosVer soluçõesSoluçõesCapacidades para tirar o ",
+      "title": "Soluções — DevClub",
+      "heading": "Capacidades para tirar o digital do modo improviso."
+    },
+    {
+      "from": "/",
+      "to": "/equipe",
+      "activeTag": "body",
+      "activeText": "Pular para o conteúdoDevClubSobreSoluçõesEquipeProjetosVer soluçõesEquipe & culturaA melhor tecnolog",
+      "title": "Equipe e cultura — DevClub",
+      "heading": "A melhor tecnologia nasce entre pessoas."
+    },
+    {
+      "from": "/",
+      "to": "/projetos",
+      "activeTag": "body",
+      "activeText": "Pular para o conteúdoDevClubSobreSoluçõesEquipeProjetosVer soluçõesProjetosProblemas reais pedem sol",
+      "title": "Projetos — DevClub",
+      "heading": "Problemas reais pedem soluções com personalidade."
+    },
+    {
+      "from": "/sobre",
+      "to": "/",
+      "activeTag": "body",
+      "activeText": "Pular para o conteúdoDevClubSobreSoluçõesEquipeProjetosVer soluçõesTecnologia que encontra formaProd",
+      "title": "DevClub — Tecnologia e produtos digitais",
+      "heading": "Produtos digitais com clareza para negócios em movimento."
+    }
+  ],
+  "contact": [
+    {
+      "theme": "light",
+      "viewport": {
+        "name": "mobile-360",
+        "width": 360,
+        "height": 800
+      },
+      "state": {
+        "formCount": 0,
+        "statusText": "Envio indisponível no momentoEsta página será atualizada quando a DevClub fornecer um e-mail, telefone, mensageria ou endpoint oficial para o recebimento seguro de mensagens."
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "40.5pt (54px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<h1>Vamos dar contexto ao que vem depois.</h1>",
+              "target": [
+                "h1"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "viewport": {
+        "name": "desktop-1440",
+        "width": 1440,
+        "height": 1000
+      },
+      "state": {
+        "formCount": 0,
+        "statusText": "Envio indisponível no momentoEsta página será atualizada quando a DevClub fornecer um e-mail, telefone, mensageria ou endpoint oficial para o recebimento seguro de mensagens."
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p>O canal digital de contato da DevClub ainda não foi publicado. Assim que houver um destino oficial, este espaço receberá um formulário seguro.</p>",
+              "target": [
+                ".page-banner__description > p"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "viewport": {
+        "name": "mobile-360",
+        "width": 360,
+        "height": 800
+      },
+      "state": {
+        "formCount": 0,
+        "statusText": "Envio indisponível no momentoEsta página será atualizada quando a DevClub fornecer um e-mail, telefone, mensageria ou endpoint oficial para o recebimento seguro de mensagens."
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "40.5pt (54px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "3:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<h1>Vamos dar contexto ao que vem depois.</h1>",
+              "target": [
+                "h1"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "viewport": {
+        "name": "desktop-1440",
+        "width": 1440,
+        "height": 1000
+      },
+      "state": {
+        "formCount": 0,
+        "statusText": "Envio indisponível no momentoEsta página será atualizada quando a DevClub fornecer um e-mail, telefone, mensageria ou endpoint oficial para o recebimento seguro de mensagens."
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p>O canal digital de contato da DevClub ainda não foi publicado. Assim que houver um destino oficial, este espaço receberá um formulário seguro.</p>",
+              "target": [
+                ".page-banner__description > p"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "overflow": [
+    {
+      "route": "/",
+      "clientWidth": 1440,
+      "scrollWidth": 1478,
+      "outliers": [
+        {
+          "selector": "h3",
+          "text": "Uma plataforma que organiza o próximo passo.",
+          "left": 857,
+          "right": 1450,
+          "width": 593,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": "project-carousel glass-surface glass-surface--dark"
+        },
+        {
+          "selector": "span.custom-cursor",
+          "text": "",
+          "left": -8,
+          "right": 8,
+          "width": 16,
+          "position": "fixed",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        }
+      ],
+      "wideScroll": [
+        {
+          "selector": "div#root",
+          "text": "Pular para o conteúdoDevClubSobreSoluçõesEquipeProjetosVer soluçõesTecnologia que encontra formaProd",
+          "left": 0,
+          "right": 1440,
+          "width": 1440,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.page-transition",
+          "text": "Tecnologia que encontra formaProdutos digitais com clareza para negócios em movimento.A DevClub é um",
+          "left": 0,
+          "right": 1440,
+          "width": 1440,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.ambient.ambient--hero",
+          "text": "",
+          "left": 0,
+          "right": 1440,
+          "width": 1440,
+          "position": "absolute",
+          "overflowX": "hidden",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": "hero"
+        },
+        {
+          "selector": "div.hero__content",
+          "text": "Tecnologia que encontra formaProdutos digitais com clareza para negócios em movimento.A DevClub é um",
+          "left": 120,
+          "right": 716,
+          "width": 596,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": "hero"
+        },
+        {
+          "selector": "div.reveal.is-revealed",
+          "text": "Tecnologia que encontra formaProdutos digitais com clareza para negócios em movimento.",
+          "left": 120,
+          "right": 716,
+          "width": 596,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.431911)",
+          "clippedBy": "hero"
+        },
+        {
+          "selector": "h1",
+          "text": "Produtos digitais com clareza para negócios em movimento.",
+          "left": 120,
+          "right": 716,
+          "width": 596,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": "hero"
+        },
+        {
+          "selector": "main#conteudo",
+          "text": "Um clube para quem constróiTecnologia não precisa ser distante. Ela pode ser uma ferramenta concreta",
+          "left": 0,
+          "right": 1440,
+          "width": 1440,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "section.editorial.section",
+          "text": "Menos ruído, mais direçãoA evolução digital pede uma conversa contínua.Não entregamos uma interface ",
+          "left": 0,
+          "right": 1440,
+          "width": 1440,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.shell.editorial__grid",
+          "text": "Menos ruído, mais direçãoA evolução digital pede uma conversa contínua.Não entregamos uma interface ",
+          "left": 120,
+          "right": 1320,
+          "width": 1200,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.grid-art",
+          "text": "",
+          "left": 120,
+          "right": 707,
+          "width": 587,
+          "position": "relative",
+          "overflowX": "hidden",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.reveal.editorial__copy",
+          "text": "Menos ruído, mais direçãoA evolução digital pede uma conversa contínua.Não entregamos uma interface ",
+          "left": 851,
+          "right": 1320,
+          "width": 469,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "matrix(1, 0, 0, 1, 0, 20)",
+          "clippedBy": null
+        },
+        {
+          "selector": "h2",
+          "text": "A evolução digital pede uma conversa contínua.",
+          "left": 851,
+          "right": 1320,
+          "width": 469,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.reveal.culture__copy",
+          "text": "Cultura em construçãoCuriosidade é o nosso ponto de encontro.Reunimos diferentes especialidades em t",
+          "left": 120,
+          "right": 573,
+          "width": 453,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "matrix(1, 0, 0, 1, 0, 20)",
+          "clippedBy": null
+        },
+        {
+          "selector": "h2",
+          "text": "Curiosidade é o nosso ponto de encontro.",
+          "left": 120,
+          "right": 573,
+          "width": 453,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.reveal.culture__scene",
+          "text": "feitoemconjunto",
+          "left": 746,
+          "right": 1320,
+          "width": 574,
+          "position": "relative",
+          "overflowX": "hidden",
+          "whiteSpace": "normal",
+          "transform": "matrix(1, 0, 0, 1, 0, 20)",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.section-heading.section-heading--left",
+          "text": "Possibilidades em focoCada desafio pede uma composição própria.Estes cenários mostram tipos de traba",
+          "left": 120,
+          "right": 770,
+          "width": 650,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "h2",
+          "text": "Cada desafio pede uma composição própria.",
+          "left": 120,
+          "right": 770,
+          "width": 650,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "div#_r_0_.project-carousel.glass-surface.glass-surface--dark",
+          "text": "Cenário conceitual01 / 03Uma plataforma que organiza o próximo passo.Quando informação, pessoas e de",
+          "left": 120,
+          "right": 1320,
+          "width": 1200,
+          "position": "relative",
+          "overflowX": "hidden",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.project-visual.project-visual--0",
+          "text": "",
+          "left": 121,
+          "right": 792,
+          "width": 671,
+          "position": "absolute",
+          "overflowX": "hidden",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": "project-carousel__visual"
+        },
+        {
+          "selector": "div.project-carousel__copy",
+          "text": "01 / 03Uma plataforma que organiza o próximo passo.Quando informação, pessoas e decisões precisam se",
+          "left": 792,
+          "right": 1319,
+          "width": 527,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": "project-carousel glass-surface glass-surface--dark"
+        },
+        {
+          "selector": "div.section-heading.section-heading--left",
+          "text": "Pessoas e práticaEspecialidades que se aproximam.",
+          "left": 120,
+          "right": 770,
+          "width": 650,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "h2",
+          "text": "Especialidades que se aproximam.",
+          "left": 120,
+          "right": 770,
+          "width": 650,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.ambient.ambient--lime",
+          "text": "",
+          "left": 24,
+          "right": 1416,
+          "width": 1392,
+          "position": "absolute",
+          "overflowX": "hidden",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": "cta-section"
+        }
+      ]
+    },
+    {
+      "route": "/equipe",
+      "clientWidth": 1440,
+      "scrollWidth": 1737,
+      "outliers": [
+        {
+          "selector": "span.custom-cursor",
+          "text": "",
+          "left": -8,
+          "right": 8,
+          "width": 16,
+          "position": "fixed",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        }
+      ],
+      "wideScroll": [
+        {
+          "selector": "div#root",
+          "text": "Pular para o conteúdoDevClubSobreSoluçõesEquipeProjetosVer soluçõesEquipe & culturaA melhor tecnolog",
+          "left": 0,
+          "right": 1440,
+          "width": 1440,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.page-transition",
+          "text": "Equipe & culturaA melhor tecnologia nasce entre pessoas.A DevClub valoriza repertórios diversos, con",
+          "left": 0,
+          "right": 1440,
+          "width": 1440,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "clippedBy": null
+        },
+        {
+          "selector": "main#conteudo",
+          "text": "Equipe & culturaA melhor tecnologia nasce entre pessoas.A DevClub valoriza repertórios diversos, con",
+          "left": 0,
+          "right": 1440,
+          "width": 1440,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.shell.page-banner__grid",
+          "text": "Equipe & culturaA melhor tecnologia nasce entre pessoas.A DevClub valoriza repertórios diversos, con",
+          "left": 120,
+          "right": 1320,
+          "width": 1200,
+          "position": "relative",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": "page-banner"
+        },
+        {
+          "selector": "div.reveal.is-revealed",
+          "text": "Equipe & culturaA melhor tecnologia nasce entre pessoas.",
+          "left": 120,
+          "right": 935,
+          "width": 815,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.346718)",
+          "clippedBy": "page-banner"
+        },
+        {
+          "selector": "h1",
+          "text": "A melhor tecnologia nasce entre pessoas.",
+          "left": 120,
+          "right": 910,
+          "width": 790,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": "page-banner"
+        },
+        {
+          "selector": "div.section-heading.section-heading--left",
+          "text": "Uma equipe em composiçãoDisciplina individual, visão compartilhada.Os perfis abaixo são marcadores d",
+          "left": 120,
+          "right": 770,
+          "width": 650,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "h2",
+          "text": "Disciplina individual, visão compartilhada.",
+          "left": 120,
+          "right": 770,
+          "width": 650,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "section.section.culture-principles.section--muted",
+          "text": "perguntarcompartilharexperimentaraprenderComo trabalhamosUm clube é uma prática de pertencimento.Faz",
+          "left": 0,
+          "right": 1440,
+          "width": 1440,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.shell.culture-principles__grid",
+          "text": "perguntarcompartilharexperimentaraprenderComo trabalhamosUm clube é uma prática de pertencimento.Faz",
+          "left": 120,
+          "right": 1320,
+          "width": 1200,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.word-orbit",
+          "text": "perguntarcompartilharexperimentaraprender",
+          "left": 206,
+          "right": 506,
+          "width": 300,
+          "position": "relative",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": "reveal culture-principles__art"
+        },
+        {
+          "selector": "div.reveal",
+          "text": "Como trabalhamosUm clube é uma prática de pertencimento.Fazemos espaço para especialidades, desacord",
+          "left": 765,
+          "right": 1320,
+          "width": 555,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "matrix(1, 0, 0, 1, 0, 20)",
+          "clippedBy": null
+        },
+        {
+          "selector": "h2",
+          "text": "Um clube é uma prática de pertencimento.",
+          "left": 765,
+          "right": 1320,
+          "width": 555,
+          "position": "static",
+          "overflowX": "visible",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": null
+        },
+        {
+          "selector": "div.ambient.ambient--lime",
+          "text": "",
+          "left": 24,
+          "right": 1416,
+          "width": 1392,
+          "position": "absolute",
+          "overflowX": "hidden",
+          "whiteSpace": "normal",
+          "transform": "none",
+          "clippedBy": "cta-section"
+        }
+      ]
+    }
+  ]
+}

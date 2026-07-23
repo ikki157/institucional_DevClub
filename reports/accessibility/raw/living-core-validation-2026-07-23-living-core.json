@@ -1,0 +1,544 @@
+{
+  "generatedAt": "2026-07-23T16:58:37.754Z",
+  "baseURL": "http://127.0.0.1:4173",
+  "assertions": [
+    {
+      "name": "Conteúdo e CTA estão disponíveis desde o primeiro frame",
+      "passed": true,
+      "details": {
+        "actionAvailable": true,
+        "fallbackPresent": true,
+        "headingVisible": true,
+        "intro": "true"
+      }
+    },
+    {
+      "name": "Fallback estrutural existe antes do WebGL",
+      "passed": true,
+      "details": {
+        "actionAvailable": true,
+        "fallbackPresent": true,
+        "headingVisible": true,
+        "intro": "true"
+      }
+    },
+    {
+      "name": "Entrada especial inicia apenas na primeira visita da sessão",
+      "passed": true,
+      "details": {
+        "actionAvailable": true,
+        "fallbackPresent": true,
+        "headingVisible": true,
+        "intro": "true"
+      }
+    },
+    {
+      "name": "Renderizador usa um único Canvas persistente ou fallback seguro",
+      "passed": true,
+      "details": {
+        "active": "true",
+        "canvasCount": 1,
+        "canvasPointerEvents": "none",
+        "drawCalls": 6,
+        "fallbackOpacity": 0,
+        "geometries": 6,
+        "particles": 48,
+        "profile": "low",
+        "renderer": "ready",
+        "textures": 0,
+        "variant": "home"
+      }
+    },
+    {
+      "name": "Cena mantém orçamento de draw calls e não usa texturas",
+      "passed": true,
+      "details": {
+        "active": "true",
+        "canvasCount": 1,
+        "canvasPointerEvents": "none",
+        "drawCalls": 6,
+        "fallbackOpacity": 0,
+        "geometries": 6,
+        "particles": 48,
+        "profile": "low",
+        "renderer": "ready",
+        "textures": 0,
+        "variant": "home"
+      }
+    },
+    {
+      "name": "Nível alto respeita o orçamento de partículas",
+      "passed": true,
+      "details": {
+        "active": "true",
+        "canvasCount": 1,
+        "canvasPointerEvents": "none",
+        "drawCalls": 6,
+        "fallbackOpacity": 0,
+        "geometries": 6,
+        "particles": 48,
+        "profile": "low",
+        "renderer": "ready",
+        "textures": 0,
+        "variant": "home"
+      }
+    },
+    {
+      "name": "Camada decorativa nunca captura ponteiro",
+      "passed": true,
+      "details": {
+        "active": "true",
+        "canvasCount": 1,
+        "canvasPointerEvents": "none",
+        "drawCalls": 6,
+        "fallbackOpacity": 0,
+        "geometries": 6,
+        "particles": 48,
+        "profile": "low",
+        "renderer": "ready",
+        "textures": 0,
+        "variant": "home"
+      }
+    },
+    {
+      "name": "Entrada termina dentro da janela de 1,5–2,5 segundos",
+      "passed": true,
+      "details": {
+        "intro": "false",
+        "seen": "1"
+      }
+    },
+    {
+      "name": "Flag da entrada é limitada à sessão",
+      "passed": true,
+      "details": {
+        "intro": "false",
+        "seen": "1"
+      }
+    },
+    {
+      "name": "Recarregar na mesma sessão não repete a entrada",
+      "passed": true,
+      "details": {
+        "reloadIntro": "false"
+      }
+    },
+    {
+      "name": "Transição de rota dura entre 500 e 850 ms",
+      "passed": true,
+      "details": {
+        "routeMeasurement": 679.9000000022352
+      }
+    },
+    {
+      "name": "Canvas não é recriado durante a troca de rota",
+      "passed": true,
+      "details": {
+        "activeTag": "H1",
+        "canvasCount": 1,
+        "path": "/sobre",
+        "persistenceProbe": "stable",
+        "variant": "about"
+      }
+    },
+    {
+      "name": "Rota e morfologia terminam no estado Sobre",
+      "passed": true,
+      "details": {
+        "activeTag": "H1",
+        "canvasCount": 1,
+        "path": "/sobre",
+        "persistenceProbe": "stable",
+        "variant": "about"
+      }
+    },
+    {
+      "name": "Foco é movido ao H1 após a transição",
+      "passed": true,
+      "details": {
+        "activeTag": "H1",
+        "canvasCount": 1,
+        "path": "/sobre",
+        "persistenceProbe": "stable",
+        "variant": "about"
+      }
+    },
+    {
+      "name": "Navegação rápida é interrompível e termina na última intenção",
+      "passed": true,
+      "details": {
+        "activeTag": "H1",
+        "canvasCount": 1,
+        "path": "/projetos",
+        "transition": "idle",
+        "variant": "projects"
+      }
+    },
+    {
+      "name": "Navegação rápida não duplica o Canvas",
+      "passed": true,
+      "details": {
+        "activeTag": "H1",
+        "canvasCount": 1,
+        "path": "/projetos",
+        "transition": "idle",
+        "variant": "projects"
+      }
+    },
+    {
+      "name": "Voltar e avançar preservam o histórico correto",
+      "passed": true,
+      "details": {
+        "backPath": "/sobre",
+        "forwardPath": "/projetos"
+      }
+    },
+    {
+      "name": "Tema muda sem reconstruir o contexto WebGL",
+      "passed": true,
+      "details": {
+        "canvasStable": "stable",
+        "theme": "dark"
+      }
+    },
+    {
+      "name": "Acesso direto mantém conteúdo e variante em /",
+      "passed": true,
+      "details": {
+        "heading": "Produtos digitais com clareza para negócios em movimento.",
+        "path": "/",
+        "active": "false",
+        "canvasCount": 0,
+        "canvasPointerEvents": null,
+        "drawCalls": 0,
+        "fallbackOpacity": 0.72,
+        "geometries": 0,
+        "particles": 0,
+        "profile": "fallback",
+        "renderer": "fallback",
+        "textures": 0,
+        "variant": "home"
+      }
+    },
+    {
+      "name": "Acesso direto mantém conteúdo e variante em /sobre",
+      "passed": true,
+      "details": {
+        "heading": "Tecnologia feita para acompanhar o que muda.",
+        "path": "/sobre",
+        "active": "false",
+        "canvasCount": 0,
+        "canvasPointerEvents": null,
+        "drawCalls": 0,
+        "fallbackOpacity": 0.72,
+        "geometries": 0,
+        "particles": 0,
+        "profile": "fallback",
+        "renderer": "fallback",
+        "textures": 0,
+        "variant": "about"
+      }
+    },
+    {
+      "name": "Acesso direto mantém conteúdo e variante em /solucoes",
+      "passed": true,
+      "details": {
+        "heading": "Capacidades para tirar o digital do modo improviso.",
+        "path": "/solucoes",
+        "active": "false",
+        "canvasCount": 0,
+        "canvasPointerEvents": null,
+        "drawCalls": 0,
+        "fallbackOpacity": 0.72,
+        "geometries": 0,
+        "particles": 0,
+        "profile": "fallback",
+        "renderer": "fallback",
+        "textures": 0,
+        "variant": "solutions"
+      }
+    },
+    {
+      "name": "Acesso direto mantém conteúdo e variante em /equipe",
+      "passed": true,
+      "details": {
+        "heading": "A melhor tecnologia nasce entre pessoas.",
+        "path": "/equipe",
+        "active": "false",
+        "canvasCount": 0,
+        "canvasPointerEvents": null,
+        "drawCalls": 0,
+        "fallbackOpacity": 0.72,
+        "geometries": 0,
+        "particles": 0,
+        "profile": "fallback",
+        "renderer": "fallback",
+        "textures": 0,
+        "variant": "team"
+      }
+    },
+    {
+      "name": "Acesso direto mantém conteúdo e variante em /projetos",
+      "passed": true,
+      "details": {
+        "heading": "Problemas reais pedem soluções com personalidade.",
+        "path": "/projetos",
+        "active": "false",
+        "canvasCount": 0,
+        "canvasPointerEvents": null,
+        "drawCalls": 0,
+        "fallbackOpacity": 0.72,
+        "geometries": 0,
+        "particles": 0,
+        "profile": "fallback",
+        "renderer": "fallback",
+        "textures": 0,
+        "variant": "projects"
+      }
+    },
+    {
+      "name": "Acesso direto mantém conteúdo e variante em /contato",
+      "passed": true,
+      "details": {
+        "heading": "Vamos dar contexto ao que vem depois.",
+        "path": "/contato",
+        "active": "false",
+        "canvasCount": 0,
+        "canvasPointerEvents": null,
+        "drawCalls": 0,
+        "fallbackOpacity": 0.5,
+        "geometries": 0,
+        "particles": 0,
+        "profile": "fallback",
+        "renderer": "fallback",
+        "textures": 0,
+        "variant": "contact"
+      }
+    },
+    {
+      "name": "Acesso direto mantém conteúdo e variante em /rota-inexistente",
+      "passed": true,
+      "details": {
+        "heading": "Parece que esta página saiu da órbita.",
+        "path": "/rota-inexistente",
+        "active": "false",
+        "canvasCount": 0,
+        "canvasPointerEvents": null,
+        "drawCalls": 0,
+        "fallbackOpacity": 0.42,
+        "geometries": 0,
+        "particles": 0,
+        "profile": "fallback",
+        "renderer": "fallback",
+        "textures": 0,
+        "variant": "not-found"
+      }
+    },
+    {
+      "name": "mobile-360 seleciona nível de qualidade responsivo",
+      "passed": true,
+      "details": {
+        "active": "false",
+        "canvasCount": 0,
+        "canvasPointerEvents": null,
+        "drawCalls": 0,
+        "fallbackOpacity": 0.3,
+        "geometries": 0,
+        "particles": 0,
+        "profile": "fallback",
+        "renderer": "fallback",
+        "textures": 0,
+        "variant": "home"
+      }
+    },
+    {
+      "name": "mobile-360 não introduz overflow horizontal",
+      "passed": true,
+      "details": {
+        "clientWidth": 360,
+        "scrollWidth": 360
+      }
+    },
+    {
+      "name": "Menu móvel continua operável por toque",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "tablet-768 seleciona nível de qualidade responsivo",
+      "passed": true,
+      "details": {
+        "active": "false",
+        "canvasCount": 0,
+        "canvasPointerEvents": null,
+        "drawCalls": 0,
+        "fallbackOpacity": 0.48,
+        "geometries": 0,
+        "particles": 0,
+        "profile": "fallback",
+        "renderer": "fallback",
+        "textures": 0,
+        "variant": "home"
+      }
+    },
+    {
+      "name": "tablet-768 não introduz overflow horizontal",
+      "passed": true,
+      "details": {
+        "clientWidth": 768,
+        "scrollWidth": 768
+      }
+    },
+    {
+      "name": "Movimento reduzido usa composição estática sem Canvas contínuo",
+      "passed": true,
+      "details": {
+        "reduced": {
+          "active": "false",
+          "canvasCount": 0,
+          "canvasPointerEvents": null,
+          "drawCalls": 0,
+          "fallbackOpacity": 0.72,
+          "geometries": 0,
+          "particles": 0,
+          "profile": "fallback",
+          "renderer": "fallback",
+          "textures": 0,
+          "variant": "home"
+        },
+        "animationState": {
+          "canvasCount": 0,
+          "fallbackAnimation": "none",
+          "intro": "false"
+        }
+      }
+    },
+    {
+      "name": "Movimento reduzido ignora a entrada de sessão",
+      "passed": true,
+      "details": {
+        "canvasCount": 0,
+        "fallbackAnimation": "none",
+        "intro": "false"
+      }
+    },
+    {
+      "name": "Navegação reduzida é imediata e sem transição visual",
+      "passed": true,
+      "details": {
+        "duration": 25.799999997019768,
+        "activeTag": "H1",
+        "transition": "idle"
+      }
+    },
+    {
+      "name": "Navegação reduzida ainda gerencia foco",
+      "passed": true,
+      "details": {
+        "activeTag": "H1",
+        "transition": "idle"
+      }
+    },
+    {
+      "name": "WebGL indisponível ativa fallback CSS sem remover conteúdo",
+      "passed": true,
+      "details": {
+        "active": "false",
+        "canvasCount": 0,
+        "canvasPointerEvents": null,
+        "drawCalls": 0,
+        "fallbackOpacity": 0.72,
+        "geometries": 0,
+        "particles": 0,
+        "profile": "fallback",
+        "renderer": "fallback",
+        "textures": 0,
+        "variant": "home"
+      }
+    },
+    {
+      "name": "Fallback preserva a navegação",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "Nível baixo limita partículas e DPR sem remover a experiência",
+      "passed": true,
+      "details": {
+        "active": "true",
+        "canvasCount": 1,
+        "canvasPointerEvents": "none",
+        "drawCalls": 6,
+        "fallbackOpacity": 0.00280804,
+        "geometries": 6,
+        "particles": 48,
+        "profile": "low",
+        "renderer": "ready",
+        "textures": 0,
+        "variant": "home"
+      }
+    },
+    {
+      "name": "Loop pausa quando a página fica oculta",
+      "passed": true,
+      "details": {
+        "active": "false",
+        "canvasCount": 1,
+        "canvasPointerEvents": "none",
+        "drawCalls": 6,
+        "fallbackOpacity": 0.305136,
+        "geometries": 6,
+        "particles": 48,
+        "profile": "low",
+        "renderer": "ready",
+        "textures": 0,
+        "variant": "home"
+      }
+    },
+    {
+      "name": "Perda de contexto exibe fallback e interrompe o loop",
+      "passed": true,
+      "details": {
+        "active": "false",
+        "canvasCount": 1,
+        "canvasPointerEvents": "none",
+        "drawCalls": 6,
+        "fallbackOpacity": 0.162406,
+        "geometries": 6,
+        "particles": 48,
+        "profile": "low",
+        "renderer": "lost",
+        "textures": 0,
+        "variant": "home"
+      }
+    },
+    {
+      "name": "Contexto WebGL é restaurado sem recarregar a página",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "Nenhum erro inesperado de console ou página foi observado",
+      "passed": true,
+      "details": {
+        "errors": []
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "states": {
+    "desktop": {
+      "active": "true",
+      "canvasCount": 1,
+      "canvasPointerEvents": "none",
+      "drawCalls": 6,
+      "fallbackOpacity": 0,
+      "geometries": 6,
+      "particles": 48,
+      "profile": "low",
+      "renderer": "ready",
+      "textures": 0,
+      "variant": "home"
+    }
+  }
+}

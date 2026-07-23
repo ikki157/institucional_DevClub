@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="DevClub: estratégia, design e engenharia para produtos digitais com propósito." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f4f5ee" />
+    <script>
+      (() => {
+        const storageKey = 'devclub-theme'
+        const root = document.documentElement
+        let theme = 'light'
+        let source = 'fallback'
+
+        try {
+          const storedTheme = window.localStorage?.getItem(storageKey)
+          if (storedTheme === 'light' || storedTheme === 'dark') {
+            theme = storedTheme
+            source = 'manual'
+          } else if (typeof window.matchMedia === 'function') {
+            theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+            source = 'system'
+          }
+        } catch {
+          try {
+            if (typeof window.matchMedia === 'function') {
+              theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+              source = 'system'
+            }
+          } catch {
+            theme = 'light'
+            source = 'fallback'
+          }
+        }
+
+        root.dataset.theme = theme
+        root.dataset.themeSource = source
+        root.style.colorScheme = theme
+        document.querySelector('meta[name="theme-color"]')?.setAttribute(
+          'content',
+          theme === 'dark' ? '#11150e' : '#f4f5ee',
+        )
+      })()
+    </script>
+    <title>DevClub — Tecnologia e produtos digitais</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
