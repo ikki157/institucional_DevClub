@@ -7,11 +7,12 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview",
+    "preview": "npm run build && wrangler dev",
     "test:living-core": "node scripts/validate-living-core.mjs",
     "test:theme": "node scripts/validate-theme.mjs",
     "test:a11y-report": "node --test .agents/skills/audit-wcag-accessibility/tests/reporting.test.mjs",
-    "audit:a11y": "node .agents/skills/audit-wcag-accessibility/scripts/run-accessibility-audit.mjs"
+    "audit:a11y": "node .agents/skills/audit-wcag-accessibility/scripts/run-accessibility-audit.mjs",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "@react-three/fiber": "9.6.1",
@@ -21,6 +22,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.12.1",
+    "@cloudflare/vite-plugin": "^1.47.0",
     "@eslint/js": "^10.0.1",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
@@ -31,6 +33,7 @@
     "eslint-plugin-react-refresh": "^0.5.3",
     "globals": "^17.7.0",
     "playwright": "^1.61.1",
-    "vite": "^8.1.1"
+    "vite": "^8.1.1",
+    "wrangler": "^4.114.0"
   }
 }
